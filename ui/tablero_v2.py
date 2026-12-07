@@ -357,17 +357,8 @@ class Aplicacion:
                 info["tramos"].append(
                     {"t0": info["fin"], "t1": t, "a": info["pos"], "b": info["pos"], "arco": False}
                 )
-            for indice in range(len(viaje["puntos"]) - 1):
-                info["tramos"].append(
-                    {
-                        "t0": t,
-                        "t1": t + PASO_L,
-                        "a": viaje["puntos"][indice],
-                        "b": viaje["puntos"][indice + 1],
-                        "arco": False,
-                    }
-                )
-                t += PASO_L
+            rectos, t = _tramos_rectos(viaje["puntos"], t)
+            info["tramos"].extend(rectos)
             info["fin"] = t
             info["pos"] = viaje["puntos"][-1]
         for casilla, info in por_casilla.items():
@@ -916,6 +907,38 @@ def _arco(a: tuple[float, float], b: tuple[float, float], u: float) -> tuple[flo
     )
 
 
+def _sigue_recto(a: tuple[float, float], b: tuple[float, float], c: tuple[float, float]) -> bool:
+    dx1, dy1 = b[0] - a[0], b[1] - a[1]
+    dx2, dy2 = c[0] - b[0], c[1] - b[1]
+    if abs(dx1 * dy2 - dy1 * dx2) > 2:
+        return False
+    return dx1 * dx2 + dy1 * dy2 >= 0
+
+
+def _tramos_rectos(puntos: list[tuple[int, int]], t: float) -> tuple[list[dict], float]:
+    if len(puntos) < 2:
+        return [], t
+    tramos = []
+    origen = puntos[0]
+    previo = puntos[1]
+    pasos = 1
+    for punto in puntos[2:]:
+        if _sigue_recto(origen, previo, punto):
+            previo = punto
+            pasos += 1
+            continue
+        tramos.append(
+            {"t0": t, "t1": t + PASO_L * pasos, "a": origen, "b": previo, "arco": False}
+        )
+        t += PASO_L * pasos
+        origen = previo
+        previo = punto
+        pasos = 1
+    tramos.append({"t0": t, "t1": t + PASO_L * pasos, "a": origen, "b": previo, "arco": False})
+    t += PASO_L * pasos
+    return tramos, t
+
+
 def _punto_sprite(sprite: dict, t: float) -> tuple[float, float]:
     tramos = sprite["tramos"]
     if t <= tramos[0]["t0"]:
@@ -924,7 +947,6 @@ def _punto_sprite(sprite: dict, t: float) -> tuple[float, float]:
         if t <= tramo["t1"]:
             duracion = tramo["t1"] - tramo["t0"]
             u = 0.0 if duracion <= 0 else (t - tramo["t0"]) / duracion
-            u = u * u * (3 - 2 * u)
             if tramo["arco"]:
                 return _arco(tramo["a"], tramo["b"], u)
             return (
