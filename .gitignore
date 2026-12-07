@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+evaluacion/audios/
+evaluacion/resultados.json
+evaluacion/ultima.wav
+.venv/

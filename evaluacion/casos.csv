@@ -1,0 +1,31 @@
+id,fen,frase,tipo,uci
+1,"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",peon e4,jugada,e2e4
+2,"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",peon e cuatro,jugada,e2e4
+3,"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",peon de e2 a e4,jugada,e2e4
+4,"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",caballo f3,jugada,g1f3
+5,"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",caballo c3,jugada,b1c3
+6,"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",cabello f3,jugada,g1f3
+7,"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",alfil c4,rechazo,
+8,"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",dama h5,rechazo,
+9,"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",enroque corto,rechazo,
+10,"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",peon e5,rechazo,
+11,"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",come en d5,rechazo,
+12,"rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1",alfil c4,jugada,f1c4
+13,"rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1",alfil b5,jugada,f1b5
+14,"rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1",caballo f3,jugada,g1f3
+15,"rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1",peon d4,jugada,d2d4
+16,"r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1",enroque corto,jugada,e1g1
+17,"r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1",enroque largo,jugada,e1c1
+18,"r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1",enroque,ambigua,e1c1|e1g1
+19,"4k3/8/8/6N1/8/2N5/8/4K3 w - - 0 1",caballo e4,ambigua,c3e4|g5e4
+20,"4k3/8/8/6N1/8/2N5/8/4K3 w - - 0 1",caballo de c3 a e4,jugada,c3e4
+21,"4k3/8/8/6N1/8/2N5/8/4K3 w - - 0 1",caballo de g5 a e4,jugada,g5e4
+22,"4k3/8/8/6N1/8/2N5/8/4K3 w - - 0 1",caballo f7,jugada,g5f7
+23,"4k3/8/8/6N1/8/2N5/8/4K3 w - - 0 1",rey e2,jugada,e1e2
+24,"rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",peon come d5,jugada,e4d5
+25,"rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",come en d5,jugada,e4d5
+26,"rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",peon e5,jugada,e4e5
+27,"rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",torre a3,rechazo,
+28,"rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1",peon e5,jugada,e7e5
+29,"rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1",caballo c6,jugada,b8c6
+30,"rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1",caballo f6,jugada,g8f6
