@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 
 load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
-_MODELO = "gemini-2.5-flash"
+_MODELO = "gemini-3.5-flash-lite"
 
 
 def disponible() -> bool:
