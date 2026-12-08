@@ -15,7 +15,6 @@ from pathlib import Path
 import chess
 import pygame
 
-from interprete.llm import interpretar as interpretar_llm
 from interprete.reglas import interpretar
 from juego.partida import Partida
 
@@ -52,7 +51,6 @@ MOTIVOS = {
     "vacia": "No se oyó ninguna orden.",
     "no_entendida": "No entendí la pieza o la casilla.",
     "ilegal": "Esa jugada no es legal en esta posición.",
-    "sin_api": "El modelo de lenguaje está apagado. Falta GEMINI_API_KEY.",
 }
 
 
@@ -843,22 +841,6 @@ class Aplicacion:
         self.sprites = []
         self.mensaje = "Partida nueva. Mantén espacio para hablar."
 
-    def _comparar(self) -> None:
-        if not self.ultima_frase:
-            self.mensaje = "Primero di o escribe una jugada."
-            return
-        self.mensaje = "Consultando al modelo…"
-        self._dibujar()
-        pygame.display.flip()
-        tablero = chess.Board(self.fen_de_la_frase)
-        resultado = interpretar_llm(tablero, self.ultima_frase)
-        if resultado["tipo"] == "jugada":
-            self.mensaje = f"El modelo elige {resultado['uci']}."
-        elif resultado["tipo"] == "ambigua":
-            self.mensaje = "El modelo ve varias: " + ", ".join(resultado["opciones"])
-        else:
-            self._aplicar_resultado(resultado)
-
     def _calcular_layout(self) -> None:
         reserva = 240
         ancho_libre = self.ancho - ANCHO_PANEL - reserva - MARGEN * 4
@@ -1074,8 +1056,6 @@ class Aplicacion:
             y = self._parrafo(f"Oí: {self.ultima_frase}", y, panel)
         y += 12
         self._boton(panel, y, "Nueva partida", self._nueva_partida)
-        y += 46
-        self._boton(panel, y, "Comparar con el modelo", self._comparar)
         y += 46
         for uci in self.opciones:
             self._boton(panel, y, _texto_opcion(uci), lambda elegido=uci: self._animar_uci(elegido))

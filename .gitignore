@@ -2,6 +2,8 @@
 __pycache__/
 *.pyc
 evaluacion/audios/
+evaluacion/voces/**/*.wav
 evaluacion/resultados.json
 evaluacion/ultima.wav
+entrenamiento/salida/
 .venv/

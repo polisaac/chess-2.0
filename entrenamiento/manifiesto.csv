@@ -1,0 +1,101 @@
+id,conjunto,toma,hablante,archivo,frase,fen,uci
+01,entrenamiento,1,usuario,evaluacion/voces/entrenamiento/01_t1.wav,peon e cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,e2e4
+01,entrenamiento,2,usuario,evaluacion/voces/entrenamiento/01_t2.wav,peon e cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,e2e4
+01,entrenamiento,3,usuario,evaluacion/voces/entrenamiento/01_t3.wav,peon e cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,e2e4
+01,entrenamiento,4,usuario,evaluacion/voces/entrenamiento/01_t4.wav,peon e cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,e2e4
+01,entrenamiento,5,usuario,evaluacion/voces/entrenamiento/01_t5.wav,peon e cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,e2e4
+01,entrenamiento,6,usuario,evaluacion/voces/entrenamiento/01_t6.wav,peon e cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,e2e4
+01,entrenamiento,7,usuario,evaluacion/voces/entrenamiento/01_t7.wav,peon e cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,e2e4
+01,entrenamiento,8,usuario,evaluacion/voces/entrenamiento/01_t8.wav,peon e cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,e2e4
+01,prueba,1,mujer,evaluacion/voces/prueba/01_t1.wav,peon e cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,e2e4
+01,prueba,2,mujer,evaluacion/voces/prueba/01_t2.wav,peon e cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,e2e4
+02,entrenamiento,1,usuario,evaluacion/voces/entrenamiento/02_t1.wav,caballo efe tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,g1f3
+02,entrenamiento,2,usuario,evaluacion/voces/entrenamiento/02_t2.wav,caballo efe tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,g1f3
+02,entrenamiento,3,usuario,evaluacion/voces/entrenamiento/02_t3.wav,caballo efe tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,g1f3
+02,entrenamiento,4,usuario,evaluacion/voces/entrenamiento/02_t4.wav,caballo efe tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,g1f3
+02,entrenamiento,5,usuario,evaluacion/voces/entrenamiento/02_t5.wav,caballo efe tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,g1f3
+02,entrenamiento,6,usuario,evaluacion/voces/entrenamiento/02_t6.wav,caballo efe tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,g1f3
+02,entrenamiento,7,usuario,evaluacion/voces/entrenamiento/02_t7.wav,caballo efe tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,g1f3
+02,entrenamiento,8,usuario,evaluacion/voces/entrenamiento/02_t8.wav,caballo efe tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,g1f3
+02,prueba,1,mujer,evaluacion/voces/prueba/02_t1.wav,caballo efe tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,g1f3
+02,prueba,2,mujer,evaluacion/voces/prueba/02_t2.wav,caballo efe tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,g1f3
+03,entrenamiento,1,usuario,evaluacion/voces/entrenamiento/03_t1.wav,caballo ce tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,b1c3
+03,entrenamiento,2,usuario,evaluacion/voces/entrenamiento/03_t2.wav,caballo ce tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,b1c3
+03,entrenamiento,3,usuario,evaluacion/voces/entrenamiento/03_t3.wav,caballo ce tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,b1c3
+03,entrenamiento,4,usuario,evaluacion/voces/entrenamiento/03_t4.wav,caballo ce tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,b1c3
+03,entrenamiento,5,usuario,evaluacion/voces/entrenamiento/03_t5.wav,caballo ce tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,b1c3
+03,entrenamiento,6,usuario,evaluacion/voces/entrenamiento/03_t6.wav,caballo ce tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,b1c3
+03,entrenamiento,7,usuario,evaluacion/voces/entrenamiento/03_t7.wav,caballo ce tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,b1c3
+03,entrenamiento,8,usuario,evaluacion/voces/entrenamiento/03_t8.wav,caballo ce tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,b1c3
+03,prueba,1,mujer,evaluacion/voces/prueba/03_t1.wav,caballo ce tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,b1c3
+03,prueba,2,mujer,evaluacion/voces/prueba/03_t2.wav,caballo ce tres,rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1,b1c3
+04,entrenamiento,1,usuario,evaluacion/voces/entrenamiento/04_t1.wav,alfil ce cuatro,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1,f1c4
+04,entrenamiento,2,usuario,evaluacion/voces/entrenamiento/04_t2.wav,alfil ce cuatro,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1,f1c4
+04,entrenamiento,3,usuario,evaluacion/voces/entrenamiento/04_t3.wav,alfil ce cuatro,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1,f1c4
+04,entrenamiento,4,usuario,evaluacion/voces/entrenamiento/04_t4.wav,alfil ce cuatro,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1,f1c4
+04,entrenamiento,5,usuario,evaluacion/voces/entrenamiento/04_t5.wav,alfil ce cuatro,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1,f1c4
+04,entrenamiento,6,usuario,evaluacion/voces/entrenamiento/04_t6.wav,alfil ce cuatro,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1,f1c4
+04,entrenamiento,7,usuario,evaluacion/voces/entrenamiento/04_t7.wav,alfil ce cuatro,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1,f1c4
+04,entrenamiento,8,usuario,evaluacion/voces/entrenamiento/04_t8.wav,alfil ce cuatro,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1,f1c4
+04,prueba,1,mujer,evaluacion/voces/prueba/04_t1.wav,alfil ce cuatro,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1,f1c4
+04,prueba,2,mujer,evaluacion/voces/prueba/04_t2.wav,alfil ce cuatro,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1,f1c4
+05,entrenamiento,1,usuario,evaluacion/voces/entrenamiento/05_t1.wav,enroque corto,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1g1
+05,entrenamiento,2,usuario,evaluacion/voces/entrenamiento/05_t2.wav,enroque corto,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1g1
+05,entrenamiento,3,usuario,evaluacion/voces/entrenamiento/05_t3.wav,enroque corto,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1g1
+05,entrenamiento,4,usuario,evaluacion/voces/entrenamiento/05_t4.wav,enroque corto,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1g1
+05,entrenamiento,5,usuario,evaluacion/voces/entrenamiento/05_t5.wav,enroque corto,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1g1
+05,entrenamiento,6,usuario,evaluacion/voces/entrenamiento/05_t6.wav,enroque corto,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1g1
+05,entrenamiento,7,usuario,evaluacion/voces/entrenamiento/05_t7.wav,enroque corto,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1g1
+05,entrenamiento,8,usuario,evaluacion/voces/entrenamiento/05_t8.wav,enroque corto,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1g1
+05,prueba,1,mujer,evaluacion/voces/prueba/05_t1.wav,enroque corto,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1g1
+05,prueba,2,mujer,evaluacion/voces/prueba/05_t2.wav,enroque corto,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1g1
+06,entrenamiento,1,usuario,evaluacion/voces/entrenamiento/06_t1.wav,enroque largo,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1c1
+06,entrenamiento,2,usuario,evaluacion/voces/entrenamiento/06_t2.wav,enroque largo,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1c1
+06,entrenamiento,3,usuario,evaluacion/voces/entrenamiento/06_t3.wav,enroque largo,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1c1
+06,entrenamiento,4,usuario,evaluacion/voces/entrenamiento/06_t4.wav,enroque largo,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1c1
+06,entrenamiento,5,usuario,evaluacion/voces/entrenamiento/06_t5.wav,enroque largo,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1c1
+06,entrenamiento,6,usuario,evaluacion/voces/entrenamiento/06_t6.wav,enroque largo,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1c1
+06,entrenamiento,7,usuario,evaluacion/voces/entrenamiento/06_t7.wav,enroque largo,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1c1
+06,entrenamiento,8,usuario,evaluacion/voces/entrenamiento/06_t8.wav,enroque largo,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1c1
+06,prueba,1,mujer,evaluacion/voces/prueba/06_t1.wav,enroque largo,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1c1
+06,prueba,2,mujer,evaluacion/voces/prueba/06_t2.wav,enroque largo,r3k2r/pppppppp/8/8/8/8/PPPPPPPP/R3K2R w KQkq - 0 1,e1c1
+07,entrenamiento,1,usuario,evaluacion/voces/entrenamiento/07_t1.wav,peon come de cinco,rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,e4d5
+07,entrenamiento,2,usuario,evaluacion/voces/entrenamiento/07_t2.wav,peon come de cinco,rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,e4d5
+07,entrenamiento,3,usuario,evaluacion/voces/entrenamiento/07_t3.wav,peon come de cinco,rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,e4d5
+07,entrenamiento,4,usuario,evaluacion/voces/entrenamiento/07_t4.wav,peon come de cinco,rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,e4d5
+07,entrenamiento,5,usuario,evaluacion/voces/entrenamiento/07_t5.wav,peon come de cinco,rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,e4d5
+07,entrenamiento,6,usuario,evaluacion/voces/entrenamiento/07_t6.wav,peon come de cinco,rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,e4d5
+07,entrenamiento,7,usuario,evaluacion/voces/entrenamiento/07_t7.wav,peon come de cinco,rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,e4d5
+07,entrenamiento,8,usuario,evaluacion/voces/entrenamiento/07_t8.wav,peon come de cinco,rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,e4d5
+07,prueba,1,mujer,evaluacion/voces/prueba/07_t1.wav,peon come de cinco,rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,e4d5
+07,prueba,2,mujer,evaluacion/voces/prueba/07_t2.wav,peon come de cinco,rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2,e4d5
+08,entrenamiento,1,usuario,evaluacion/voces/entrenamiento/08_t1.wav,dama hache cinco,rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2,d1h5
+08,entrenamiento,2,usuario,evaluacion/voces/entrenamiento/08_t2.wav,dama hache cinco,rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2,d1h5
+08,entrenamiento,3,usuario,evaluacion/voces/entrenamiento/08_t3.wav,dama hache cinco,rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2,d1h5
+08,entrenamiento,4,usuario,evaluacion/voces/entrenamiento/08_t4.wav,dama hache cinco,rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2,d1h5
+08,entrenamiento,5,usuario,evaluacion/voces/entrenamiento/08_t5.wav,dama hache cinco,rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2,d1h5
+08,entrenamiento,6,usuario,evaluacion/voces/entrenamiento/08_t6.wav,dama hache cinco,rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2,d1h5
+08,entrenamiento,7,usuario,evaluacion/voces/entrenamiento/08_t7.wav,dama hache cinco,rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2,d1h5
+08,entrenamiento,8,usuario,evaluacion/voces/entrenamiento/08_t8.wav,dama hache cinco,rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2,d1h5
+08,prueba,1,mujer,evaluacion/voces/prueba/08_t1.wav,dama hache cinco,rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2,d1h5
+08,prueba,2,mujer,evaluacion/voces/prueba/08_t2.wav,dama hache cinco,rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2,d1h5
+09,entrenamiento,1,usuario,evaluacion/voces/entrenamiento/09_t1.wav,caballo de be ocho a ce seis,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1,b8c6
+09,entrenamiento,2,usuario,evaluacion/voces/entrenamiento/09_t2.wav,caballo de be ocho a ce seis,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1,b8c6
+09,entrenamiento,3,usuario,evaluacion/voces/entrenamiento/09_t3.wav,caballo de be ocho a ce seis,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1,b8c6
+09,entrenamiento,4,usuario,evaluacion/voces/entrenamiento/09_t4.wav,caballo de be ocho a ce seis,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1,b8c6
+09,entrenamiento,5,usuario,evaluacion/voces/entrenamiento/09_t5.wav,caballo de be ocho a ce seis,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1,b8c6
+09,entrenamiento,6,usuario,evaluacion/voces/entrenamiento/09_t6.wav,caballo de be ocho a ce seis,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1,b8c6
+09,entrenamiento,7,usuario,evaluacion/voces/entrenamiento/09_t7.wav,caballo de be ocho a ce seis,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1,b8c6
+09,entrenamiento,8,usuario,evaluacion/voces/entrenamiento/09_t8.wav,caballo de be ocho a ce seis,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1,b8c6
+09,prueba,1,mujer,evaluacion/voces/prueba/09_t1.wav,caballo de be ocho a ce seis,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1,b8c6
+09,prueba,2,mujer,evaluacion/voces/prueba/09_t2.wav,caballo de be ocho a ce seis,rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1,b8c6
+10,entrenamiento,1,usuario,evaluacion/voces/entrenamiento/10_t1.wav,reina de cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 1,d1d4
+10,entrenamiento,2,usuario,evaluacion/voces/entrenamiento/10_t2.wav,reina de cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 1,d1d4
+10,entrenamiento,3,usuario,evaluacion/voces/entrenamiento/10_t3.wav,reina de cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 1,d1d4
+10,entrenamiento,4,usuario,evaluacion/voces/entrenamiento/10_t4.wav,reina de cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 1,d1d4
+10,entrenamiento,5,usuario,evaluacion/voces/entrenamiento/10_t5.wav,reina de cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 1,d1d4
+10,entrenamiento,6,usuario,evaluacion/voces/entrenamiento/10_t6.wav,reina de cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 1,d1d4
+10,entrenamiento,7,usuario,evaluacion/voces/entrenamiento/10_t7.wav,reina de cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 1,d1d4
+10,entrenamiento,8,usuario,evaluacion/voces/entrenamiento/10_t8.wav,reina de cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 1,d1d4
+10,prueba,1,mujer,evaluacion/voces/prueba/10_t1.wav,reina de cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 1,d1d4
+10,prueba,2,mujer,evaluacion/voces/prueba/10_t2.wav,reina de cuatro,rnbqkbnr/pppppppp/8/8/8/8/PPP1PPPP/RNBQKBNR w KQkq - 0 1,d1d4
