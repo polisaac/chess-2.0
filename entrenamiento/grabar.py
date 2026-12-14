@@ -3,10 +3,12 @@
 Cada hablante graba en su carpeta. Desde ajedrez-voz:
 
     python entrenamiento/grabar.py entrenamiento usuario
-    python entrenamiento/grabar.py prueba mujer
+    python entrenamiento/grabar.py entrenamiento mujer
+    python entrenamiento/grabar.py prueba tercero
 
 El primer argumento es el conjunto (entrenamiento o prueba).
-El segundo es el hablante, tal como está en el CSV (usuario o mujer).
+El segundo es el hablante del CSV: usuario, mujer o tercero.
+Usuario y mujer entrenan. El tercero solo graba la prueba.
 
 Enter empieza la toma, Enter la termina. Si el archivo ya existe y dura
 al menos 0.4 s, se salta. Escribe s y Enter para dejar esa toma para después.
@@ -48,12 +50,13 @@ def duracion(ruta: Path) -> float:
 
 
 def uso() -> None:
-    nombres = ", ".join(hablantes()) if MANIFIESTO.exists() else "usuario, mujer"
+    nombres = ", ".join(hablantes()) if MANIFIESTO.exists() else "usuario, mujer, tercero"
     print("Uso: python entrenamiento/grabar.py <conjunto> <hablante>")
     print(f"  conjunto: {' | '.join(CONJUNTOS)}")
     print(f"  hablante: {nombres}")
     print("Ejemplo: python entrenamiento/grabar.py entrenamiento usuario")
-    print("         python entrenamiento/grabar.py prueba mujer")
+    print("         python entrenamiento/grabar.py entrenamiento mujer")
+    print("         python entrenamiento/grabar.py prueba tercero")
 
 
 def main() -> None:
@@ -71,7 +74,7 @@ def main() -> None:
         print(f"No hay tomas de {hablante} en {conjunto}.")
         sys.exit(1)
     print(f"{conjunto.upper()}. Habla solo {hablante}.")
-    print("Estas tomas van a su carpeta y no se mezclan con las del otro hablante.")
+    print("Estas tomas van a su carpeta y no se mezclan con las de los otros hablantes.")
     print("Di exactamente las palabras de la pantalla, y después calla.")
     print("Enter empieza. Enter termina. s y Enter salta la toma.\n")
     for indice, fila in enumerate(pendientes, start=1):
