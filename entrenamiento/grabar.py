@@ -1,12 +1,17 @@
-"""Graba el guion del manifiesto, una toma por archivo.
+"""Graba el guion de manifiesto.csv, una toma por archivo.
 
-Desde la carpeta ajedrez-voz:
+Cada hablante graba en su carpeta. Desde ajedrez-voz:
 
-    python entrenamiento/grabar.py entrenamiento
-    python entrenamiento/grabar.py prueba
+    python entrenamiento/grabar.py entrenamiento usuario
+    python entrenamiento/grabar.py prueba mujer
+
+El primer argumento es el conjunto (entrenamiento o prueba).
+El segundo es el hablante, tal como está en el CSV (usuario o mujer).
 
 Enter empieza la toma, Enter la termina. Si el archivo ya existe y dura
 al menos 0.4 s, se salta. Escribe s y Enter para dejar esa toma para después.
+
+El guion del primer experimento está en evidencia_manifiesto_1.csv y no se usa aquí.
 """
 import csv
 import sys
@@ -19,11 +24,21 @@ sys.path.insert(0, str(RAIZ))
 from voz.grabador import Grabador
 
 MANIFIESTO = Path(__file__).with_name("manifiesto.csv")
+CONJUNTOS = ("entrenamiento", "prueba")
 
 
-def filas(conjunto: str) -> list[dict]:
+def filas(conjunto: str, hablante: str) -> list[dict]:
     with MANIFIESTO.open(encoding="utf-8") as archivo:
-        return [fila for fila in csv.DictReader(archivo) if fila["conjunto"] == conjunto]
+        return [
+            fila
+            for fila in csv.DictReader(archivo)
+            if fila["conjunto"] == conjunto and fila["hablante"] == hablante
+        ]
+
+
+def hablantes() -> list[str]:
+    with MANIFIESTO.open(encoding="utf-8") as archivo:
+        return sorted({fila["hablante"] for fila in csv.DictReader(archivo)})
 
 
 def duracion(ruta: Path) -> float:
@@ -32,17 +47,31 @@ def duracion(ruta: Path) -> float:
         return archivo.getnframes() / tasa if tasa else 0.0
 
 
+def uso() -> None:
+    nombres = ", ".join(hablantes()) if MANIFIESTO.exists() else "usuario, mujer"
+    print("Uso: python entrenamiento/grabar.py <conjunto> <hablante>")
+    print(f"  conjunto: {' | '.join(CONJUNTOS)}")
+    print(f"  hablante: {nombres}")
+    print("Ejemplo: python entrenamiento/grabar.py entrenamiento usuario")
+    print("         python entrenamiento/grabar.py prueba mujer")
+
+
 def main() -> None:
-    if len(sys.argv) != 2 or sys.argv[1] not in {"entrenamiento", "prueba"}:
-        print("Uso: python entrenamiento/grabar.py entrenamiento")
-        print("     python entrenamiento/grabar.py prueba")
+    if len(sys.argv) != 3 or sys.argv[1] not in CONJUNTOS:
+        uso()
         sys.exit(1)
     conjunto = sys.argv[1]
-    pendientes = filas(conjunto)
-    if conjunto == "prueba":
-        print("PRUEBA. Habla la mujer. Estas tomas no entran al entrenamiento.")
-    else:
-        print("ENTRENAMIENTO. Habla solo tú. La mujer no graba estas tomas.")
+    hablante = sys.argv[2]
+    if hablante not in hablantes():
+        print(f"No hay filas para el hablante {hablante}.")
+        uso()
+        sys.exit(1)
+    pendientes = filas(conjunto, hablante)
+    if not pendientes:
+        print(f"No hay tomas de {hablante} en {conjunto}.")
+        sys.exit(1)
+    print(f"{conjunto.upper()}. Habla solo {hablante}.")
+    print("Estas tomas van a su carpeta y no se mezclan con las del otro hablante.")
     print("Di exactamente las palabras de la pantalla, y después calla.")
     print("Enter empieza. Enter termina. s y Enter salta la toma.\n")
     for indice, fila in enumerate(pendientes, start=1):
